@@ -16,3 +16,7 @@ cd my-first-repo
 3. 변경사항을 커밋합니다 (`git commit -m 'Add some improvement'`)
 4. 브랜치에 push 합니다 (`git push origin feature/improvement`)
 5. Pull Request를 엽니다
+
+## 라이선스
+
+이 프로젝트는 [MIT License](LICENSE) 하에 배포됩니다.
